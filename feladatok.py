@@ -44,8 +44,8 @@ def otodik_feladat():
     for i in range(5):
         bekeres = float(input("Írj be egy valós számot:"))
         szamok.append(bekeres)
-        min_hely = szamok[0]
-        for i in szamok:
-            if i < min_hely:
-                min_hely = i
+    min_hely = szamok[0]
+    for i in szamok:
+        if i < min_hely:
+            min_hely = i
     return print(f"Legkisebb szám: {min_hely}")
